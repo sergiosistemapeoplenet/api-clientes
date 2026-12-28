@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: api-clientes
+
+datasource:
+  host: jdbc:mysql://yaqhv2.h.filess.io:3308/bdclientes_f9a389145e
+  user: bdclientes_f9a389145e
+  pass: ce06ef3aa2861a9d04ccc34ff6ada5d467dd0015
+
+server:
+  port: 8081
+
+cors:
+  allowed-origins:
+    - http://localhost:4200
+    - https://www.cotiinformatica.com.br
