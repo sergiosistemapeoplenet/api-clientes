@@ -13,4 +13,4 @@ server:
 cors:
   allowed-origins:
     - http://localhost:4200
-    - https://www.cotiinformatica.com.br
+    - https://web-clientes-1-n90v.onrender.com
